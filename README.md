@@ -1,3 +1,7 @@
-# Zimam
+# Zimam Labs
 
-The home of [Zimam](https://github.com/zimamlabs). `profile/README.md` is the organisation page; `brand/` holds the logo files (the mark, the avatar, the Arabic word tile and the badge).
+The home of [Zimam Labs](https://github.com/zimamlabs).
+
+- `profile/README.md` is the organization page; its pictures are in `profile/assets/`.
+- `brand/` holds the logo files: both languages, English, Arabic, stacked, the mark alone and the app icon. Files ending in `-on-dark` are for dark backgrounds.
+- `brand/tokens/` holds the colours and sizes as JSON and CSS.

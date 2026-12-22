@@ -1,0 +1,35 @@
+{
+  "font-family": {
+    "ui": "Inter",
+    "arabic": "Tajawal",
+    "display": "DM Serif Display",
+    "code": "JetBrains Mono"
+  },
+  "font-size": {
+    "display": 64,
+    "h1": 48,
+    "h2": 36,
+    "h3": 28,
+    "h4": 22,
+    "body-large": 18,
+    "body": 16,
+    "body-small": 14,
+    "caption": 12
+  },
+  "spacing": {
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "6": 24,
+    "8": 32,
+    "12": 48,
+    "16": 64
+  },
+  "radius": {
+    "small": 8,
+    "medium": 12,
+    "large": 20,
+    "full": 999
+  }
+}

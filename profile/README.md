@@ -1,34 +1,46 @@
-<p align="center"><img src="https://raw.githubusercontent.com/zimamlabs/.github/main/brand/zimam-labs-banner.png?v=1" alt="Zimam Labs: tools for a more intentional life" width="100%"></p>
+<div align="center">
 
-<h1 align="center">Zimam <span lang="ar" dir="rtl">زمام</span></h1>
+  <img src="https://raw.githubusercontent.com/zimamlabs/.github/main/profile/assets/github-readme-banner.png" alt="Zimam Labs. Thoughtful Products. Meaningful Impact." width="100%" />
 
-<p align="center"><b>One private place to run your life, in Arabic and English.</b></p>
+  <h1>Zimam Labs | زمام</h1>
 
-**Zimam** means the reins. We are building one app that brings the parts of your day together, instead of a separate app for each.
+  <p><strong>Thoughtful Products. Meaningful Impact.</strong></p>
 
-| | |
-|---|---|
-| **Write** | Notes and a daily journal |
-| **Do** | Tasks, projects and goals |
-| **Grow** | Habits, books and reading goals |
-| **Look after yourself** | Health, medicines and gym |
-| **Manage money** | Accounts, spending, budgets and debts |
+  <p>An independent software product company building thoughtful digital experiences through technology, engineering, and intentional design.</p>
 
-## Where it stands
+</div>
 
-Zimam is in development and has not been released yet.
+---
 
-| Part | State |
-|---|---|
-| Android app | In development. Projects, goals and books come next |
-| Cloud sync | Planned, encrypted on your device so that the server cannot read your data |
-| Web app | Planned |
+## About Zimam Labs
 
-## What we hold on to
+Zimam Labs is an independent software product company focused on building useful, thoughtful, and well-engineered digital experiences.
 
-- **Your phone comes first.** The app works without a network and without an account. Sync will be your choice.
-- **Plain files.** You can save everything as one file and take it with you.
-- **No ads and no tracking.**
-- **Arabic done properly**, right to left, on every screen.
+We believe technology should serve people, solve meaningful problems, and make everyday experiences better.
 
-<p align="center"><sub>Zimam Labs · tools for a more intentional life</sub></p>
+Our approach combines:
+
+- **Thoughtful Engineering:** building reliable and maintainable software.
+- **Intentional Design:** prioritizing clarity, usability, and simplicity.
+- **Meaningful Technology:** focusing on real problems rather than unnecessary complexity.
+- **Long-term Thinking:** building products with sustainability and quality in mind.
+
+## Our Philosophy
+
+Technology should be useful, understandable, and built with intention.
+
+We value good engineering, thoughtful product decisions, and experiences that respect people's time and attention.
+
+## Connect
+
+- GitHub: https://github.com/zimamlabs
+
+---
+
+<div align="center">
+
+**Zimam Labs | زمام**
+
+*Thoughtful Products. Meaningful Impact.*
+
+</div>
