@@ -1,6 +1,6 @@
 <div align="center">
 
-  <h1>Selfware Labs | سيلفوير</h1>
+  <h1>Selfware Solutions | سيلفوير</h1>
 
   <p><strong>Thoughtful Products. Meaningful Impact.</strong></p>
 
@@ -10,9 +10,9 @@
 
 ---
 
-## About Selfware Labs
+## About Selfware Solutions
 
-Selfware Labs is an independent software product company focused on building useful, thoughtful, and well-engineered digital experiences.
+Selfware Solutions is an independent software product company focused on building useful, thoughtful, and well-engineered digital experiences.
 
 We believe technology should serve people, solve meaningful problems, and make everyday experiences better.
 
@@ -37,7 +37,7 @@ We value good engineering, thoughtful product decisions, and experiences that re
 
 <div align="center">
 
-**Selfware Labs | سيلفوير**
+**Selfware Solutions | سيلفوير**
 
 *Thoughtful Products. Meaningful Impact.*
 
