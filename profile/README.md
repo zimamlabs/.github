@@ -1,8 +1,6 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/zimamlabs/.github/main/profile/assets/github-readme-banner.png" alt="Zimam Labs. Thoughtful Products. Meaningful Impact." width="100%" />
-
-  <h1>Zimam Labs | زمام</h1>
+  <h1>Selfware Labs | سيلفوير</h1>
 
   <p><strong>Thoughtful Products. Meaningful Impact.</strong></p>
 
@@ -12,9 +10,9 @@
 
 ---
 
-## About Zimam Labs
+## About Selfware Labs
 
-Zimam Labs is an independent software product company focused on building useful, thoughtful, and well-engineered digital experiences.
+Selfware Labs is an independent software product company focused on building useful, thoughtful, and well-engineered digital experiences.
 
 We believe technology should serve people, solve meaningful problems, and make everyday experiences better.
 
@@ -39,7 +37,7 @@ We value good engineering, thoughtful product decisions, and experiences that re
 
 <div align="center">
 
-**Zimam Labs | زمام**
+**Selfware Labs | سيلفوير**
 
 *Thoughtful Products. Meaningful Impact.*
 
